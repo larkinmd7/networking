@@ -1,0 +1,11 @@
+# Only the distributable skill and its tests belong in Git.
+*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/scripts/
+!/scripts/paths.py
+!/tests/
+!/tests/test_paths.py
